@@ -77,8 +77,7 @@ https://doi.org/10.13328/j.cnki.jos.007771
 
 The same three strategies ranked highest on all four platforms. Compared with the neutral baseline, **keyword reinforcement** increased [source visibility](#visibility-metrics) by **25.84%** overall, followed by **structured summaries** (18.79%) and **technical terminology** (13.48%).
 
-<details>
-<summary><strong>Results and prompts for all eight strategies</strong></summary>
+### Results and prompts for all eight strategies
 
 These results come from [Table 2 of the paper](https://rjxb.alljournals.cn/jos/article/pdf/7771#page=15). Select a strategy to view its Chinese prompt. Confidence intervals refer to relative gains.
 
@@ -95,8 +94,6 @@ These results come from [Table 2 of the paper](https://rjxb.alljournals.cn/jos/a
 | [Source attribution](prompts/rewrite_prompts/cite_sources.txt) | 18.73% | 5.62% | 4.76–6.52% |
 
 The code uses `keyword_stuffing` for the strategy called *keyword reinforcement* (关键词强化) in the paper.
-
-</details>
 
 ## Dataset
 
@@ -137,8 +134,7 @@ print(Counter(q["domain"] for q in questions))
 print(questions[0]["query_zh"])
 ```
 
-<details>
-<summary><strong>Repository guide</strong></summary>
+## Repository guide
 
 | Path | Contents |
 |---|---|
@@ -150,8 +146,6 @@ print(questions[0]["query_zh"])
 | [`03`](03_rewrite_sources.py) · [`04`](04_compact_rewrites.py) | Generate and consolidate rewrites |
 | [`05`](05_generate_answers.py) · [`06`](06_finalize_answers.py) | Generate answers and verify coverage |
 | [`07`](07_compute_visibility_metrics.py) | Compute visibility metrics and reports |
-
-</details>
 
 ## Experiments
 
@@ -217,8 +211,7 @@ Each platform answers each question five times per condition. The baseline uses 
 | Rewrites | 600 questions × 5 positions × 8 strategies × 4 platforms × 5 runs | 480,000 |
 | **Total** | | **492,000** |
 
-<details>
-<summary><strong>Published settings and script defaults</strong></summary>
+#### Published settings and script defaults
 
 [Section 4.1.2 of the paper](https://rjxb.alljournals.cn/jos/article/pdf/7771#page=13) reports the following settings. The commands below use the repository defaults.
 
@@ -229,8 +222,6 @@ Each platform answers each question five times per condition. The baseline uses 
 | Answer generation | Temperature 1.0, top-p 1.0, 4,000 output tokens, thinking disabled | Temperature 1.0, top-p 1.0, 8,192 output tokens. Thinking explicitly disabled for Qwen and Doubao |
 
 For the paper’s answer settings, use `--max-tokens 4000 --thinking disabled` in both invocations of `05_generate_answers.py` in place of `--max-tokens 8192`. Set `--temperature 0 --top-p 1.0` for stages `02` and `03`. Only `03` exposes `--thinking disabled` for source preparation.
-
-</details>
 
 Preview the task count and model inputs first.
 
