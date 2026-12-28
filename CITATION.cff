@@ -3,21 +3,20 @@ message: "If you use CNGEO, please cite the accompanying paper."
 title: "CNGEO"
 type: dataset
 authors:
-
-- family-names: "Li"
-  given-names: "Tong"
-- family-names: "Wu"
-  given-names: "Rongbang"
-- family-names: "Li"
-  given-names: "Qinghao"
-- family-names: "Jia"
-  given-names: "Gui"
-- family-names: "Gao"
-  given-names: "Xiangyu"
-- family-names: "Fan"
-  given-names: "Ju"
-- family-names: "Xu"
-  given-names: "Ke"
+  - family-names: "Li"
+    given-names: "Tong"
+  - family-names: "Wu"
+    given-names: "Rongbang"
+  - family-names: "Li"
+    given-names: "Qinghao"
+  - family-names: "Jia"
+    given-names: "Gui"
+  - family-names: "Gao"
+    given-names: "Xiangyu"
+  - family-names: "Fan"
+    given-names: "Ju"
+  - family-names: "Xu"
+    given-names: "Ke"
 repository-code: "https://github.com/litonglab/CNGEO"
 
 preferred-citation:
@@ -40,3 +39,11 @@ preferred-citation:
       given-names: "Ke"
   journal: "Journal of Software"
   year: 2026
+  volume: 37
+  issue: 12
+  start: 4351
+  end: 4376
+  doi: "10.13328/j.cnki.jos.007771"
+  url: "https://www.jos.org.cn/josen/article/abstract/7771"
+  languages:
+    - zh
